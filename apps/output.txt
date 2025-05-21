@@ -1,0 +1,93 @@
+PS C:\Users\hp\Desktop\learnPython> & C:/Python313/python.exe c:/Users/hp/Desktop/learnPython/apps/inventory.py
+INVENTORY MANAGEMENT SYSTEM
+1. Display Inventory
+2. Add Item
+3. Update Item Quantity
+4. Remove Item
+5. Exit
+Enter your choice (1-5): 2
+Enter item name: Rice
+Enter quantity: 10
+Item 'Rice' added successfully!
+
+INVENTORY MANAGEMENT SYSTEM
+1. Display Inventory
+2. Add Item
+3. Update Item Quantity
+4. Remove Item
+5. Exit
+Enter your choice (1-5): 2
+Enter item name: salt
+Enter quantity: 15
+Item 'salt' added successfully!
+
+INVENTORY MANAGEMENT SYSTEM
+1. Display Inventory
+2. Add Item
+3. Update Item Quantity
+4. Remove Item
+5. Exit
+Enter your choice (1-5): soap
+Invalid choice. Please try again.
+
+INVENTORY MANAGEMENT SYSTEM
+1. Display Inventory
+2. Add Item
+3. Update Item Quantity
+4. Remove Item
+5. Exit
+Enter your choice (1-5): 2
+Enter item name: soap
+Enter quantity: 18
+Item 'soap' added successfully!
+
+INVENTORY MANAGEMENT SYSTEM
+1. Display Inventory
+2. Add Item
+3. Update Item Quantity
+4. Remove Item
+5. Exit
+Enter your choice (1-5): 2
+Enter item name: Millet
+Enter quantity: 20
+Item 'Millet' added successfully!
+
+INVENTORY MANAGEMENT SYSTEM
+1. Display Inventory
+2. Add Item
+3. Update Item Quantity
+4. Remove Item
+5. Exit
+Enter your choice (1-5): 1
+
+Current Inventory:
+1. Name: Rice | Quantity: 10
+2. Name: salt | Quantity: 15
+3. Name: soap | Quantity: 18
+4. Name: Millet | Quantity: 20
+
+INVENTORY MANAGEMENT SYSTEM
+1. Display Inventory
+2. Add Item
+3. Update Item Quantity
+4. Remove Item
+5. Exit
+Enter your choice (1-5): 3 
+
+Current Inventory:
+1. Name: Rice | Quantity: 10
+2. Name: salt | Quantity: 15
+3. Name: soap | Quantity: 18
+4. Name: Millet | Quantity: 20
+
+Enter the item number to update: 1
+Enter new quantity: 20
+Item updated successfully!
+
+INVENTORY MANAGEMENT SYSTEM
+1. Display Inventory
+2. Add Item
+3. Update Item Quantity
+4. Remove Item
+5. Exit
+Enter your choice (1-5): 
