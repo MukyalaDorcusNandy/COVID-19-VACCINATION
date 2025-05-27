@@ -1,3 +1,6 @@
+
+#write a program to handle errors, the program should ask for two numbers using input and then 
+#divides them .use an infinite loop to keep asking until input is provided 
 while True:
     try:
         num1 = float(input("Enter first number: "))

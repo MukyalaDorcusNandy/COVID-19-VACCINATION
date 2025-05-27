@@ -8,3 +8,5 @@ def factorial_recursive(n):
 # User input
 num = int(input("Enter a number to find its factorial: "))
 print(f"Factorial of {num} is {factorial_recursive(num)}")
+
+
