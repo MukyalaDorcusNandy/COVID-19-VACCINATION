@@ -1,8 +1,0 @@
-Enter first number: abc
-Invalid input. Please enter numeric values.
-Enter first number: 24
-Enter second number: 0
-Cannot divide by zero. Try again.
-Enter first number: 20
-Enter second number: 2
-The result is: 10.0

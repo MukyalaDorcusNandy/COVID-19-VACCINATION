@@ -1,2 +1,0 @@
-Enter a number to find its factorial: 5
-Factorial of 5 is 120
